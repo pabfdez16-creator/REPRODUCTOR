@@ -1,0 +1,23 @@
+name: Reproductor
+options:
+  deploymentTarget:
+    iOS: "12.0"
+targets:
+  Reproductor:
+    type: application
+    platform: iOS
+    deploymentTarget: "12.0"
+    sources:
+      - Sources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Reproductor
+        UILaunchStoryboardName: LaunchScreen
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.reproductor.ios
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
